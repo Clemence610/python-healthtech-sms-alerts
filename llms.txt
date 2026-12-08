@@ -1,0 +1,19 @@
+# python-healthtech-sms-alerts
+
+> A typed Python service for patient-safe appointment SMS notifications.
+
+## What this repository proves
+
+User outcome: A focused architecture decision record showing how appointment state becomes a patient-safe SMS.
+Use case: healthtech-sms-notifications
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `sms.batch.send`
+
+Infrai capabilities used: sms.batch.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_appointment_alerts.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
